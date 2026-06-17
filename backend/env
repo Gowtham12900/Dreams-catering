@@ -1,0 +1,8 @@
+PORT=5000
+JWT_SECRET=dreams_catering_super_secret_jwt_key_2024
+
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=dreams_catering
+DB_PORT=3306

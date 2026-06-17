@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Disallow admin panel indexing
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://dreamscatering.com/sitemap.xml
